@@ -83,6 +83,13 @@ if st.button("Analyze Requirements"):
 
                 result = response.choices[0].message.content
 
+                  # Save for Part 3 Export
+                st.session_state["ai_result"] = result
+
+                st.success("Analysis Complete!")
+                st.subheader("2. AI Analysis Result")
+                st.markdown(result)
+
 
 
                # Download as Text - Simple Export for Part 2
@@ -97,12 +104,7 @@ if st.button("Analyze Requirements"):
             st.error(f"Error: {e}")
             st.info("Tip: Check if your Groq API Key is correct. If you see Quota error, wait 60 seconds and try again. Free tier has limit.")
 
-                # Save for Part 3 Export
-                st.session_state["ai_result"] = result
-
-                st.success("Analysis Complete!")
-                st.subheader("2. AI Analysis Result")
-                st.markdown(result)
+              
 
 
 
