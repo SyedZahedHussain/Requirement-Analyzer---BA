@@ -1,4 +1,0 @@
-Stramlit
-Groq
-Pandas
-Openpyxl
