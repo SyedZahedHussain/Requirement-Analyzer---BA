@@ -1,4 +1,4 @@
-import stramlit as st
+import streamlit as st
 from groq import Groq
 
 st.set_page_config(page_title = "AI Powered Requirement Analysis Tool", layout = "wide")
@@ -8,8 +8,8 @@ st.write("Convert Messy stakeholder notes into clean BRD, Requirements, User sto
 
 #Sidebard
 
-st.side.header("Settings")
-api_key = st.sidebar.text_input("Enter Groq API"), type = "password", help = "Get free key from console.groq.com")
+st.sidebar.header("Settings")
+api_key = st.sidebar.text_input("Enter Groq API", type = "password", help = "Get free key from console.groq.com")
 
 st.sidebar.write("Model: openai/gpt-oss-120b (Locked)")
 st.sidebar.write("Cost: 100% Free - Groq Free Tier")
